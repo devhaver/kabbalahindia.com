@@ -19,7 +19,7 @@ const solid = computed(
 
 const header = ref<HTMLElement | null>(null);
 const menuButton = ref<HTMLButtonElement | null>(null);
-const isDesktop = useMediaQuery("(min-width: 48rem)");
+const isDesktop = useMediaQuery("(min-width: 64rem)");
 
 const closeMenu = () => {
   menuOpen.value = false;
@@ -71,7 +71,7 @@ onClickOutside(header, closeMenu);
           v-for="l in links"
           :key="l.href"
           :to="l.href"
-          class="font-body-en text-indigo-500 hidden rounded-sm text-[0.9375rem] hover:underline hover:underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-indigo-500 md:inline"
+          class="font-body-en text-indigo-500 hidden rounded-sm text-[0.9375rem] hover:underline hover:underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-indigo-500 lg:inline"
         >
           {{ l.label }}
         </NuxtLink>
@@ -85,7 +85,7 @@ onClickOutside(header, closeMenu);
       <button
         ref="menuButton"
         type="button"
-        class="text-indigo-500 -mr-2 inline-flex size-11 items-center justify-center shrink-0 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 md:hidden"
+        class="text-indigo-500 -mr-2 inline-flex size-11 items-center justify-center shrink-0 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 lg:hidden"
         :aria-expanded="menuOpen"
         aria-controls="mobile-menu"
         :aria-label="menuOpen ? 'Close menu' : 'Open menu'"
@@ -101,7 +101,7 @@ onClickOutside(header, closeMenu);
       v-show="menuOpen"
       id="mobile-menu"
       aria-label="Mobile"
-      class="bg-mist-50/95 border-mist-200 flex flex-col border-b px-5 pb-3 backdrop-blur-md md:hidden"
+      class="bg-mist-50/95 border-mist-200 flex flex-col border-b px-5 pb-3 backdrop-blur-md lg:hidden"
     >
       <NuxtLink
         v-for="l in links"
