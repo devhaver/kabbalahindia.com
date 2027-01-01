@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@nuxt/fonts": "^1.2.1",
-    "@nuxt/ui": "^4.10.0",
+    "@nuxt/ui": "^4.13.3",
     "@vueuse/core": "^14.4.0",
     "@vueuse/nuxt": "^14.3.0",
     "@weburz/carousel": "^0.3.4",
